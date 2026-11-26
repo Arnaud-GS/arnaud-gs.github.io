@@ -25,10 +25,10 @@ author:
   name             : "Arnaud Grivet Sébert"
   pronouns         : # example: "she/her"  
   bio              : # "Short biography for the left-hand sidebar"
-  location         : "Palaiseau"
-  employer         : "Ecole Polytechnique"
+  location         : "Stockholm, Sweden"
+  employer         : "KTH"
   uri              : # URL
-  email            : "grivetsebert@lix.polytechnique.fr" 
+  email            : "arnaudgs@kth.se" 
 
   # Academic websites
   arxiv            : # URL - Update with the correct link to your profile
